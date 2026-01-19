@@ -206,6 +206,7 @@ export default function HomePage() {
               </p>
               <h3 className="mt-3 text-sm font-semibold text-white">
                 Interfaces claires et modernes
+                
               </h3>
               <p className="mt-2 text-xs text-white/60">
                 Pages d’accueil, dashboards, tunnels de conversion pensés pour
